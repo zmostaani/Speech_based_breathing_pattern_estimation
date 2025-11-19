@@ -1,0 +1,2965 @@
+# jgen -vvv grid_search.yaml config_template.py 'generated/config_{{ train.model }}_{{ train.database_name }}.py' run_template.sh run.sh
+train:
+
+# jgen -vvv grid_search.yaml config_template_philips_ds.py 'generated/config_{{ train.model }}_{{ train.database_name }}.py' run_template.sh run_philips_ds.sh
+
+# jgen -vvv grid_search.yaml config_template_ucl.py 'generated/config_{{ train.model }}_{{ train.database_name }}.py' run_template.sh run.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+#### This section to make the output of the models trained for compare-bsc consistent
+# jgen -vvv grid_search.yaml config_template_ucl.py 'generated_ucl_old/config_{{ train.model }}_{{ train.database_name }}.py' run_template.sh run.sh
+  # - {
+  #   model: model_29_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_43_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_33_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_34_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_44_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_36_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_37_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_45_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_39_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_03_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_06_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_29_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_43_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_33_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_34_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_44_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_36_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_37_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_45_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_39_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+
+
+# jgen -vvv grid_search.yaml config_template_ucl_gradient.py 'generated/config_{{ train.model }}_{{ train.database_name }}_gradient.py' run_template_gradient.sh run_gradient_ucl.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "ucl",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: "ucl",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "ucl",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+
+#### train on the mix database philips_ds and ucl
+# jgen -vvv grid_search.yaml config_template_mix.py 'generated/config_{{ train.model }}_{{ train.run_name }}.py' run_template_mix.sh run_mix.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+
+# jgen -vvv grid_search.yaml config_template_mix_gradient.py 'generated/config_{{ train.model }}_{{ train.run_name }}_gradient.py' run_template_mix_gradient.sh run_gradient_mix.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: ["philips_ds", "ucl"],
+  #   run_name: 'mix',
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+
+  ### models with downsampled version of philips database:
+
+# jgen -vvv grid_search.yaml config_template_philips_ds.py 'generated/config_{{ train.model }}_{{ train.database_name }}.py' run_template.sh run_philips_ds.sh
+
+  # - {
+  #   model: model_01_test,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_01_corr2_v2,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr2_v2,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr2_v2,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr2_v2,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr2_v2,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr2_v2,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr2_v2,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr2_v2,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr2_v2,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_squared_v2,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_13_mae,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: "mae",
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_14_mae,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: "mae",
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_15_mae,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: "mae",
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  # }
+
+
+  # - {
+  #   model: model_01_corr_mae,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr_mae,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr_mae,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr_mae,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr_mae,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr_mae,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_07_corr_mae,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_08_corr_mae,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  # }
+
+  # - {
+  #   model: model_09_corr_mae,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  # }
+
+# jgen -vvv grid_search.yaml config_template_philips_ds_gradient.py 'generated/config_{{ train.model }}_{{ train.database_name }}_gradient.py' run_template_gradient.sh run_gradient_philips_ds.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mse,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_13_mae,
+  #   batch_size: 32,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: "mae",
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_14_mae,
+  #   batch_size: 32,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: "mae",
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_15_mae,
+  #   batch_size: 32,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: "mae",
+  #   database_name: "philips_ds",
+  #   buffer_size: 100,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_01_corr_mae,
+  #   batch_size: 400,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr_mae,
+  #   batch_size: 512,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr_mae,
+  #   batch_size: 1024,
+  #   win: 2,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr_mae,
+  #   batch_size: 400,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr_mae,
+  #   batch_size: 512,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr_mae,
+  #   batch_size: 1024,
+  #   win: 3,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr_mae,
+  #   batch_size: 400,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr_mae,
+  #   batch_size: 512,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr_mae,
+  #   batch_size: 1024,
+  #   win: 4,
+  #   batch_norm: true,
+  #   loss: correlation_mae,
+  #   database_name: "philips_ds",
+  #   buffer_size: 1,
+  #   job_memory: 30,
+  #   gradient: True,
+  # }
+
+#jgen -vvv grid_search.yaml config_template_records.py 'generated_tf_records/config_{{ records.tf_records }}_{{ records.database_name}}.py' run_template_records.sh run_records.sh
+records:
+
+  # - {
+  #   batch_size: 400,
+  #   win: 2,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win2_corrwin400_aug0,
+  #   job_memory: 10,
+  # }
+  # - {
+  #   batch_size: 512,
+  #   win: 2,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win2_corrwin512_aug0,
+  #   job_memory: 10,
+  # }
+  # - {
+  #   batch_size: 1024,
+  #   win: 2,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win2_corrwin1024_aug0,
+  #   job_memory: 10,
+  # }
+  # - {
+  #   batch_size: 400,
+  #   win: 3,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win3_corrwin400_aug0,
+  #   job_memory: 10,
+  # }
+  # - {
+  #   batch_size: 512,
+  #   win: 3,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win3_corrwin512_aug0,
+  #   job_memory: 10,
+  # }
+  # - {
+  #   batch_size: 1024,
+  #   win: 3,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win3_corrwin1024_aug0,
+  #   job_memory: 20,
+  # }
+  # - {
+  #   batch_size: 400,
+  #   win: 4,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win4_corrwin400_aug0,
+  #   job_memory: 20,
+  # }
+  # - {
+  #   batch_size: 512,
+  #   win: 4,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win4_corrwin512_aug0,
+  #   job_memory: 20,
+  # }
+  # - {
+  #   batch_size: 1024,
+  #   win: 4,
+  #   loss: correlation,
+  #   database_name: "philips_ds",
+  #   tf_records: win4_corrwin1024_aug0,
+  #   job_memory: 20,
+  # }
+
+
+
+
+  # {
+  #   batch_size: 1024,
+  #   win: 4,
+  #   loss: correlation,
+  #   tf_records: win4_corrwin1024_aug0,
+  # }
+  # {
+  #   batch_size: 1600,
+  #   win: 4,
+  #   loss: correlation,
+  #   tf_records: win4_corrwin1600_aug0,
+  # }
+
+
+crossdb:
+# jgen -vvv grid_search.yaml config_template_cdb_ucl.py 'generated_cdb/config_{{ crossdb.model }}_{{ crossdb.trained_database }}.py' run_template_cdb.sh run_cdb_ucl.sh
+  # - {
+  #   model: model_01_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   win: 2,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   win: 3,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   win: 4,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  # }
+
+
+# jgen -vvv grid_search.yaml config_template_cdb_ucl_gradient.py 'generated_cdb/config_{{ crossdb.model }}_{{ crossdb.trained_database }}_gradient.py' run_template_cdb_gradient.sh run_cdb_gradient_ucl.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   win: 2,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   win: 3,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   win: 4,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "ucl",
+  #   database_name: "philips_ds",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+
+# jgen -vvv grid_search.yaml config_template_cdb_philips_ds.py 'generated_cdb/config_{{ crossdb.model }}_{{ crossdb.trained_database }}.py' run_template_cdb.sh run_cdb_philips_ds.sh
+  # - {
+  #   model: model_01_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   win: 2,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   win: 3,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   win: 4,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  # }
+
+
+# jgen -vvv grid_search.yaml config_template_cdb_philips_ds_gradient.py 'generated_cdb/config_{{ crossdb.model }}_{{ crossdb.trained_database }}_gradient.py' run_template_cdb_gradient.sh run_cdb_gradient_philips_ds.sh
+
+  # - {
+  #   model: model_01_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr_mse,
+  #   win: 2,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr_mse,
+  #   win: 3,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr_mse,
+  #   win: 4,
+  #   loss: correlation_mse,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_10_mse,
+  #   win: 2,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_11_mse,
+  #   win: 3,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_12_mse,
+  #   win: 4,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_01_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_02_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_03_corr,
+  #   win: 2,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_04_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 10,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_05_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_06_corr,
+  #   win: 3,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_07_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_08_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+
+  # - {
+  #   model: model_09_corr,
+  #   win: 4,
+  #   loss: correlation,
+  #   trained_database: "philips_ds",
+  #   database_name: "ucl",
+  #   job_memory: 20,
+  #   gradient: True,
+  # }
+############################
+
+# - {
+#     model: model_03,
+#     win: 2,
+#     loss: mse,
+#     trained_database: "ucl",
+#     database_name: "philips_ds",
+#   }
+# - {
+#     model: model_03_on_all,
+#     win: 2,
+#     loss: mse,
+#     trained_database: "ucl",
+#     database_name: "philips",
+#   }
+# - {
+#     model: model_39,
+#     win: 4,
+#     loss: correlation,
+#     trained_database: "ucl",
+#     database_name: "philips_ds",
+#   }
+# - {
+#     model: model_39_on_all,
+#     win: 4,
+#     loss: correlation,
+#     trained_database: "ucl",
+#     database_name: "philips",
+#   }
+# - {
+#     model: model_45_corr_mse,
+#     win: 4,
+#     loss: correlation_mse,
+#     trained_database: "ucl",
+#     database_name: "philips_ds",
+#   }
+# - {
+#     model: model_45_corr_mse_on_all,
+#     win: 4,
+#     loss: correlation_mse,
+#     trained_database: "ucl",
+#     database_name: "philips",
+#   }
+
+
+# - {
+#     model: model_01_corr_mse,
+#     win: 2,
+#     loss: correlation_mse,
+#     trained_database: "philips",
+#     database_name: "ucl",
+#   }
+# - {
+#     model: model_02_corr_mse,
+#     win: 2,
+#     loss: correlation_mse,
+#     trained_database: "philips",
+#     database_name: "ucl",
+#   }
+# - {
+#     model: model_03_corr_mse,
+#     win: 3,
+#     loss: correlation_mse,
+#     trained_database: "philips",
+#     database_name: "ucl",
+#   }
+# - {
+#     model: model_04_corr_mse,
+#     win: 3,
+#     loss: correlation_mse,
+#     trained_database: "philips",
+#     database_name: "ucl",
+#   }
+# - {
+#     model: model_05_corr_mse,
+#     win: 4,
+#     loss: correlation_mse,
+#     trained_database: "philips",
+#     database_name: "ucl",
+#   }
+
+# - {
+#     model: model_08_mse,
+#     win: 3,
+#     loss: mse,
+#     trained_database: "philips",
+#     database_name: "ucl",
+#   }
+
+# - {
+#     model: model_12_corr_mse,
+#     win: 3,
+#     loss: correlation_mse,
+#     trained_database: "philips_ds",
+#     database_name: "ucl",
+#   }
+
+
+# - {
+#     model: model_09_mse,
+#     win: 4,
+#     loss: mse,
+#     trained_database: "philips_ds",
+#     database_name: "ucl",
+#     job_memory: 30,
+#   }

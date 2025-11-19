@@ -1,0 +1,15 @@
+exp
+feat
+lists
+steps_pt/__pycache__/
+steps_tf/__pycache__/
+steps_tf/generated/
+steps_tf/generated_cdb/
+steps_tf/grid_search.yaml
+steps_tf/run.sh
+logs
+*.sql3
+*.ipynb*
+*.nfs*
+*.log
+*.out
